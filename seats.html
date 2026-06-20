@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seat Selection | SZABIST Airlines</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="seats.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <h1>SZABIST<span>Airlines</span></h1>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="bookings.html" class="nav-link">My Bookings</a></li>
+                    <li><a href="seats.html" class="nav-link active">Seats</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <!-- Filled by JavaScript -->
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Seat Selection</h1>
+                <p>Choose your preferred seat for your flight</p>
+            </div>
+        </section>
+
+        <!-- Seat Selection -->
+        <section class="seats-section">
+            <div class="container">
+                <div class="seat-selection-container">
+                    <!-- Flight Info -->
+                    <div class="flight-info-card">
+                        <div class="flight-header">
+                            <h3>Flight Information</h3>
+                            <div class="flight-status">Seat Selection Open</div>
+                        </div>
+                        <div class="flight-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Flight:</span>
+                                <span class="detail-value">SZA-789 • SZABIST Airlines</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Route:</span>
+                                <span class="detail-value">Karachi (KHI) → Dubai (DXB)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Date & Time:</span>
+                                <span class="detail-value">Dec 15, 2024 • 14:30 - 17:45</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Aircraft:</span>
+                                <span class="detail-value">Airbus A330-300</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Seats Available:</span>
+                                <span class="detail-value" id="available-seats-count">42</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Seat Map -->
+                    <div class="seat-map-container">
+                        <div class="seat-map-header">
+                            <h3>Select Your Seats</h3>
+                            <div class="seat-legend">
+                                <div class="legend-item">
+                                    <div class="legend-color seat-available"></div>
+                                    <span>Available</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color seat-selected"></div>
+                                    <span>Selected</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color seat-booked"></div>
+                                    <span>Booked</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color seat-extra"></div>
+                                    <span>Extra Legroom (+$50)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Airplane Diagram -->
+                        <div class="airplane-diagram">
+                            <!-- Cockpit -->
+                            <div class="cockpit">
+                                <i class="fas fa-plane"></i>
+                                <div class="cockpit-label">Cockpit</div>
+                            </div>
+
+                            <!-- Business Class -->
+                            <div class="cabin-section business-class">
+                                <div class="cabin-label">Business Class</div>
+                                <div class="seats-grid" id="business-class-seats">
+                                    <!-- Business class seats will be generated by JavaScript -->
+                                </div>
+                            </div>
+
+                            <!-- Premium Economy -->
+                            <div class="cabin-section premium-economy">
+                                <div class="cabin-label">Premium Economy</div>
+                                <div class="seats-grid" id="premium-economy-seats">
+                                    <!-- Premium economy seats will be generated by JavaScript -->
+                                </div>
+                            </div>
+
+                            <!-- Economy Class -->
+                            <div class="cabin-section economy-class">
+                                <div class="cabin-label">Economy Class</div>
+                                <div class="seats-grid" id="economy-class-seats">
+                                    <!-- Economy class seats will be generated by JavaScript -->
+                                </div>
+                            </div>
+
+                            <!-- Exit -->
+                            <div class="exit-section">
+                                <i class="fas fa-door-closed"></i>
+                                <div class="exit-label">Exit</div>
+                            </div>
+                        </div>
+
+                        <div class="seat-instructions">
+                            <p><i class="fas fa-info-circle"></i> Click on available seats to select. Selected seats will be highlighted in blue.</p>
+                        </div>
+                    </div>
+
+                    <!-- Selection Summary -->
+                    <div class="selection-summary">
+                        <div class="summary-header">
+                            <h3>Selection Summary</h3>
+                            <button class="btn btn-secondary" id="clear-selection">Clear All</button>
+                        </div>
+                        
+                        <div class="selected-seats" id="selected-seats-list">
+                            <p class="no-seats">No seats selected yet</p>
+                        </div>
+                        
+                        <div class="price-breakdown">
+                            <div class="price-item">
+                                <span>Base Fare (2 Passengers)</span>
+                                <span>$1,200</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Seat Selection Fee</span>
+                                <span id="seat-fee">$0</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Extra Legroom</span>
+                                <span id="extra-legroom-fee">$0</span>
+                            </div>
+                            <div class="price-item total">
+                                <span>Total Amount</span>
+                                <span id="total-amount">$1,200</span>
+                            </div>
+                        </div>
+                        
+                        <div class="seat-actions">
+                            <button class="btn btn-primary" id="confirm-seats" disabled>
+                                Confirm Seat Selection
+                            </button>
+                            <button class="btn btn-outline" onclick="window.location.href='../index.html'">
+                                Back to Search
+                            </button>
+                        </div>
+                        
+                        <div class="seat-tips">
+                            <h4><i class="fas fa-lightbulb"></i> Tips for Best Seats:</h4>
+                            <ul>
+                                <li>Window seats offer better views</li>
+                                <li>Aisle seats provide easier access</li>
+                                <li>Front rows have less turbulence</li>
+                                <li>Exit rows offer extra legroom</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>SZABIST Airlines</h3>
+                    <p>Your trusted partner for safe, comfortable, and affordable air travel to destinations worldwide.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 100 Campus Drive, Karachi, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (21) 111-922-478</li>
+                        <li><i class="fas fa-envelope"></i> info@szabistairlines.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024 SZABIST Airlines. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Seat Details Modal -->
+    <div class="modal" id="seatDetailsModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Seat Details</h2>
+            <div id="seat-details-content">
+                <!-- Seat details will be loaded here -->
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="select-seat-modal">Select This Seat</button>
+                <button class="btn btn-outline" onclick="document.getElementById('seatDetailsModal').classList.remove('active')">
+                    Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+<!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="modal-email">Email Address</label>
+                    <input type="email" id="modal-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-password">Password</label>
+                    <input type="password" id="modal-password" class="form-control" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Login</button>
+                
+                <div class="text-center">
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" class="form-control" placeholder="Create a password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" class="form-control" placeholder="Confirm your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="pages/privacy.html">Terms & Conditions</a></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="seats.js"></script>
+</body>
+</html>

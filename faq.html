@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | SZABIST Airlines</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <h1>SZABIST<span>Airlines</span></h1>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="bookings.html" class="nav-link">My Bookings</a></li>
+                    <li><a href="seats.html" class="nav-link">Seats</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <!-- Filled by JavaScript -->
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Frequently Asked Questions</h1>
+                <p>Find answers to common questions about our services</p>
+            </div>
+        </section>
+
+        <!-- FAQ Content -->
+        <section class="faq-page-section">
+            <div class="container">
+                <!-- Search FAQ -->
+                <div class="faq-search">
+                    <div class="search-container">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="faq-search" placeholder="Search for questions...">
+                        <button class="btn btn-primary">Search</button>
+                    </div>
+                </div>
+
+                <!-- FAQ Categories -->
+                <div class="faq-categories">
+                    <button class="category-btn active" data-category="all">All Questions</button>
+                    <button class="category-btn" data-category="booking">Booking & Reservations</button>
+                    <button class="category-btn" data-category="baggage">Baggage</button>
+                    <button class="category-btn" data-category="checkin">Check-in & Boarding</button>
+                    <button class="category-btn" data-category="changes">Changes & Cancellations</button>
+                    <button class="category-btn" data-category="travel">Travel Requirements</button>
+                    <button class="category-btn" data-category="special">Special Assistance</button>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div class="faq-accordion">
+                    <div class="faq-category-section active" id="all">
+                        <h2>All Questions</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="faq-category-section" id="booking">
+                        <h2>Booking & Reservations</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="faq-category-section" id="baggage">
+                        <h2>Baggage</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="faq-category-section" id="checkin">
+                        <h2>Check-in & Boarding</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="faq-category-section" id="changes">
+                        <h2>Changes & Cancellations</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="faq-category-section" id="travel">
+                        <h2>Travel Requirements</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="faq-category-section" id="special">
+                        <h2>Special Assistance</h2>
+                        <!-- Questions will be loaded by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Still Need Help -->
+                <div class="help-section">
+                    <div class="help-content">
+                        <i class="fas fa-headset"></i>
+                        <h3>Still need help?</h3>
+                        <p>Can't find the answer you're looking for? Our customer support team is here to help.</p>
+                        <div class="help-buttons">
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-envelope"></i> Contact Support
+                            </a>
+                            <a href="help-center.html" class="btn btn-outline">
+                                <i class="fas fa-question-circle"></i> Visit Help Center
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>SZABIST Airlines</h3>
+                    <p>Your trusted partner for safe, comfortable, and affordable air travel to destinations worldwide.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html" class="active">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 100 Campus Drive, Karachi, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (21) 111-922-478</li>
+                        <li><i class="fas fa-envelope"></i> info@szabistairlines.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024 SZABIST Airlines. All rights reserved.
+            </div>
+        </div>
+    </footer>
+<!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="modal-email">Email Address</label>
+                    <input type="email" id="modal-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-password">Password</label>
+                    <input type="password" id="modal-password" class="form-control" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Login</button>
+                
+                <div class="text-center">
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" class="form-control" placeholder="Create a password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" class="form-control" placeholder="Confirm your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="pages/privacy.html">Terms & Conditions</a></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>

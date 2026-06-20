@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SZABIST Airlines</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <h1>SZABIST<span>Airlines</span></h1>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="bookings.html" class="nav-link">My Bookings</a></li>
+                    <li><a href="seats.html" class="nav-link">Seats</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <!-- Filled by JavaScript -->
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch with our customer support team</p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-section">
+            <div class="container">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>We're Here to Help</h2>
+                    <p>Our customer support team is available to assist you with any questions or concerns you may have about your travel with SZABIST Airlines.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Phone Support</h3>
+                                <p>Speak with our customer service representatives</p>
+                                <div class="contact-number">+92 (21) 111-922-478</div>
+                                <div class="contact-hours">Available 24/7</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email Support</h3>
+                                <p>Send us an email and we'll respond within 24 hours</p>
+                                <div class="contact-email">support@szabistairlines.com</div>
+                                <div class="contact-email">help@szabistairlines.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Head Office</h3>
+                                <p>Visit our corporate headquarters</p>
+                                <div class="contact-address">
+                                    100 Campus Drive, Karachi, Pakistan
+                                </div>
+                                <div class="contact-hours">
+                                    Mon-Fri: 9:00 AM - 6:00 PM
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name *</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" class="form-control" placeholder="Enter your phone number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Subject *</label>
+                            <select id="contact-subject" class="form-control" required>
+                                <option value="">Select a subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="changes">Flight Changes</option>
+                                <option value="baggage">Baggage Issues</option>
+                                <option value="refund">Refund Request</option>
+                                <option value="feedback">Feedback & Suggestions</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" class="form-control" rows="5" placeholder="Describe your issue or inquiry..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="booking-reference">Booking Reference (if applicable)</label>
+                            <input type="text" id="booking-reference" class="form-control" placeholder="Enter booking reference">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="checkbox" id="contact-consent" required>
+                            <label for="contact-consent">I agree to the <a href="privacy.html">Privacy Policy</a> and consent to being contacted regarding my inquiry.</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- FAQ Preview -->
+                <div class="faq-preview">
+                    <h2>Quick Answers</h2>
+                    <p>Check if your question has already been answered:</p>
+                    
+                    <div class="quick-questions">
+                        <div class="question-item">
+                            <h3>How do I change my flight?</h3>
+                            <p>You can change your flight online through "My Bookings" or by contacting our support team.</p>
+                            <a href="faq.html#changes">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        
+                        <div class="question-item">
+                            <h3>What's the baggage allowance?</h3>
+                            <p>Baggage allowance varies by class. Check our baggage policy for detailed information.</p>
+                            <a href="faq.html#baggage">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        
+                        <div class="question-item">
+                            <h3>How do I get a refund?</h3>
+                            <p>Refund eligibility depends on your fare type. Contact support with your booking details.</p>
+                            <a href="faq.html#changes">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="view-all-faq">
+                        <a href="faq.html" class="btn btn-outline">
+                            <i class="fas fa-question-circle"></i> View All FAQs
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>SZABIST Airlines</h3>
+                    <p>Your trusted partner for safe, comfortable, and affordable air travel to destinations worldwide.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html" class="active">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 100 Campus Drive, Karachi, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (21) 111-922-478</li>
+                        <li><i class="fas fa-envelope"></i> info@szabistairlines.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024 SZABIST Airlines. All rights reserved.
+            </div>
+        </div>
+    </footer>
+<!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="modal-email">Email Address</label>
+                    <input type="email" id="modal-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-password">Password</label>
+                    <input type="password" id="modal-password" class="form-control" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Login</button>
+                
+                <div class="text-center">
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" class="form-control" placeholder="Create a password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" class="form-control" placeholder="Confirm your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="pages/privacy.html">Terms & Conditions</a></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

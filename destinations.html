@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | SZABIST Airlines</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="destinations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <h1>SZABIST<span>Airlines</span></h1>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="bookings.html" class="nav-link">My Bookings</a></li>
+                    <li><a href="seats.html" class="nav-link">Seats</a></li>
+                    <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <!-- Filled by JavaScript -->
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Explore Our Destinations</h1>
+                <p>Fly to over 500 destinations worldwide</p>
+            </div>
+        </section>
+
+        <!-- Search Destinations -->
+        <section class="search-destinations">
+            <div class="container">
+                <div class="destination-search">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="destination-search" placeholder="Search destinations...">
+                        <button class="btn btn-primary" id="search-btn">Search</button>
+                    </div>
+                    <div class="search-filters">
+                        <select id="region-filter" class="form-control">
+                            <option value="">All Regions</option>
+                            <option value="asia">Asia</option>
+                            <option value="europe">Europe</option>
+                            <option value="america">Americas</option>
+                            <option value="middle-east">Middle East</option>
+                            <option value="africa">Africa</option>
+                            <option value="australia">Australia & Pacific</option>
+                        </select>
+                        <select id="price-filter" class="form-control">
+                            <option value="">All Prices</option>
+                            <option value="low">Under $500</option>
+                            <option value="medium">$500 - $1000</option>
+                            <option value="high">Over $1000</option>
+                        </select>
+                        <select id="season-filter" class="form-control">
+                            <option value="">Best Time to Visit</option>
+                            <option value="spring">Spring</option>
+                            <option value="summer">Summer</option>
+                            <option value="fall">Fall</option>
+                            <option value="winter">Winter</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Grid -->
+        <section class="destinations-page-section section-light">
+            <div class="container">
+                <div class="destinations-header">
+                    <h2 class="section-title">Popular Destinations</h2>
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid">
+                            <i class="fas fa-th"></i> Grid
+                        </button>
+                        <button class="view-btn" data-view="list">
+                            <i class="fas fa-list"></i> List
+                        </button>
+                    </div>
+                </div>
+
+                <div class="destinations-container">
+                    <div class="destinations-grid active" id="destinations-grid-view">
+                        <!-- Destinations will be loaded by JavaScript -->
+                    </div>
+                    
+                    <div class="destinations-list" id="destinations-list-view">
+                        <!-- List view will be loaded by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Featured Cities -->
+                <div class="featured-cities">
+                    <h2 class="section-title">Featured Cities</h2>
+                    <div class="cities-slider">
+                        <!-- Cities will be loaded by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Fly With Us -->
+        <section class="why-fly-section">
+            <div class="container">
+                <h2 class="section-title">Why Fly With SZABIST Airlines?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Safety First</h3>
+                        <p>Our aircraft undergo rigorous maintenance checks and our crew receives regular safety training.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-comments"></i>
+                        <h3>24/7 Support</h3>
+                        <p>Round-the-clock customer support in multiple languages for all your travel needs.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Sustainable Travel</h3>
+                        <p>We're committed to reducing our carbon footprint through modern, fuel-efficient aircraft.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-medal"></i>
+                        <h3>Award Winning</h3>
+                        <p>Consistently rated as one of the best airlines for customer satisfaction and service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>SZABIST Airlines</h3>
+                    <p>Your trusted partner for safe, comfortable, and affordable air travel to destinations worldwide.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 100 Campus Drive, Karachi, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (21) 111-922-478</li>
+                        <li><i class="fas fa-envelope"></i> info@szabistairlines.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024 SZABIST Airlines. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Destination Details Modal -->
+    <div class="modal" id="destinationModal">
+        <div class="modal-content destination-modal">
+            <span class="close-modal">&times;</span>
+            <div id="destination-modal-content">
+                <!-- Destination details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="modal-email">Email Address</label>
+                    <input type="email" id="modal-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-password">Password</label>
+                    <input type="password" id="modal-password" class="form-control" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Login</button>
+                
+                <div class="text-center">
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" class="form-control" placeholder="Create a password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" class="form-control" placeholder="Confirm your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="pages/privacy.html">Terms & Conditions</a></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="destinations.js"></script>
+</body>
+</html>

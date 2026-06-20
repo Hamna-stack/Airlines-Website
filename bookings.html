@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | SZABIST Airlines</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="bookings.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <h1>SZABIST<span>Airlines</span></h1>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="bookings.html" class="nav-link active">My Bookings</a></li>
+                    <li><a href="seats.html" class="nav-link">Seats</a></li>
+                    <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <!-- Filled by JavaScript -->
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>My Bookings</h1>
+                <p>Manage your flight reservations</p>
+            </div>
+        </section>
+
+        <!-- Bookings Tabs -->
+        <section class="bookings-section">
+            <div class="container">
+                <div class="bookings-tabs">
+                    <button class="tab-btn active" data-tab="upcoming">Upcoming Trips</button>
+                    <button class="tab-btn" data-tab="past">Past Trips</button>
+                    <button class="tab-btn" data-tab="cancelled">Cancelled</button>
+                </div>
+
+                <!-- Bookings List -->
+                <div class="bookings-container">
+                    <div class="booking-filters">
+                        <div class="filter-group">
+                            <label for="sort-bookings">Sort by:</label>
+                            <select id="sort-bookings" class="form-control">
+                                <option value="date-desc">Date (Newest First)</option>
+                                <option value="date-asc">Date (Oldest First)</option>
+                                <option value="price-desc">Price (High to Low)</option>
+                                <option value="price-asc">Price (Low to High)</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="search-bookings">Search:</label>
+                            <input type="text" id="search-bookings" class="form-control" placeholder="Search bookings...">
+                        </div>
+                    </div>
+
+                    <div class="bookings-list" id="bookings-list">
+                        <!-- Bookings will be loaded by JavaScript -->
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="empty-state" id="empty-state" style="display: none;">
+                        <i class="fas fa-plane"></i>
+                        <h3>No Bookings Found</h3>
+                        <p>You don't have any bookings in this category yet.</p>
+                        <a href="../index.html#search" class="btn btn-primary">Book a Flight</a>
+                    </div>
+                </div>
+
+                <!-- Booking Actions -->
+                <div class="booking-actions">
+                    <div class="action-card">
+                        <i class="fas fa-plus-circle"></i>
+                        <h3>New Booking</h3>
+                        <p>Book a new flight to your desired destination</p>
+                        <a href="../index.html#search" class="btn btn-primary">Book Now</a>
+                    </div>
+                    <div class="action-card">
+                        <i class="fas fa-exchange-alt"></i>
+                        <h3>Manage Booking</h3>
+                        <p>Change flight dates, seats, or passenger details</p>
+                        <button class="btn btn-secondary" onclick="showManageBooking()">Manage</button>
+                    </div>
+                    <div class="action-card">
+                        <i class="fas fa-file-invoice"></i>
+                        <h3>E-Tickets</h3>
+                        <p>Download your e-tickets and boarding passes</p>
+                        <button class="btn btn-secondary" onclick="showETickets()">View Tickets</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>SZABIST Airlines</h3>
+                    <p>Your trusted partner for safe, comfortable, and affordable air travel to destinations worldwide.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="help-center.html">Help Center</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 100 Campus Drive, Karachi, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (21) 111-922-478</li>
+                        <li><i class="fas fa-envelope"></i> info@szabistairlines.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024 SZABIST Airlines. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Manage Booking Modal -->
+    <div class="modal" id="manageBookingModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Manage Booking</h2>
+            <form id="manageBookingForm">
+                <div class="form-group">
+                    <label for="booking-reference">Booking Reference</label>
+                    <input type="text" id="booking-reference" class="form-control" placeholder="Enter booking reference" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" class="form-control" placeholder="Enter last name" required>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Find Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- E-Tickets Modal -->
+    <div class="modal" id="eTicketsModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>E-Tickets</h2>
+            <div id="tickets-list">
+                <p>Enter your booking details to view e-tickets.</p>
+            </div>
+        </div>
+    </div>
+<!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="modal-email">Email Address</label>
+                    <input type="email" id="modal-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-password">Password</label>
+                    <input type="password" id="modal-password" class="form-control" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Login</button>
+                
+                <div class="text-center">
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" class="form-control" placeholder="Create a password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" class="form-control" placeholder="Confirm your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="pages/privacy.html">Terms & Conditions</a></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="bookings.js"></script>
+</body>
+</html>
